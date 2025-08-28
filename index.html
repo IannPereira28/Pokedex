@@ -16,7 +16,7 @@
         <h1>Pokedex</h1>
 
         <ol id="pokemonList" class="pokemons">
-            <!-- ..... Pokemons here ..... -->
+            <!-- ..... Pokemons dinâmico ..... -->
         </ol>
 
         <div class="pagination">
@@ -25,6 +25,16 @@
             </button>
         </div>
     </section>
+
+       <!-- Modal Detalhes do Pokémon -->
+    <div id="pokemonModal" class="pokemon-modal hide">
+        <div class="pokemon-modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <div id="modalPokemonContent">
+                <!-- Conteúdo dinâmico -->
+            </div>
+        </div>
+    </div>
 
     <!-- JS -->
     <script src="/assets/js/pokemon-model.js"></script>
